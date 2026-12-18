@@ -1,0 +1,4 @@
+@import "tailwindcss";
+body{@apply bg-slate-50 text-slate-900}
+button{@apply rounded-md bg-teal-800 px-4 py-2 font-semibold text-white cursor-pointer disabled:opacity-40}
+h2{@apply text-2xl font-bold}
